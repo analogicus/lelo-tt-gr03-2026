@@ -2,6 +2,7 @@
 Magic 8.3 revision 541 - Compiled on Fri Aug 15 10:24:53 CEST 2025.
 Starting magic under Tcl interpreter
 Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=2560]
 Using NULL graphics device.
 (Magic) SigWatchFile2: Invalid argument
 Processing system .magicrc file
@@ -21,10 +22,10 @@ The following types are not handled by extraction and will be treated as non-ele
 Scaled tech values by 2 / 1 to match internal grid scaling
 Loading sky130A Device Generator Menu ...
 Load AICEX tech setup...
+DRC style is now "drc(full)"
 Loading "drc/tt_um_lelo_gr03_analogicus_drc.tcl" from command line.
 Cell tt_um_lelo_gr03_analogicus read from path ../design/LELO_GR03_SKY130A
 Usage: logcommands [start|stop|update|suspend|resume [filename]]
-Coordinate value cannot be parsed:  assuming 0
 Warning:  Parent cell lists instance of "sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ" at bad file path ../design/LELO_GR03_SKY130A/sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag.
 The cell exists in the search paths at sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag.
 The discovered version will be used.
@@ -32,28 +33,40 @@ Cell sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ read from current working directory
 Cell LELO_GR03 read from path ../design/LELO_GR03_SKY130A
 Cell JNWTR_CAPX4 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_CAPX4 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_CAPX1.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_CAPX1 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_CAPX1 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_DFRNQNX1_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_DFRNQNX1_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_DFRNQNX1_CV geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_cut_M1M2_2x1.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_cut_M1M2_2x1 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_cut_M1M2_2x1 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_cut_M1M3_2x1.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_cut_M1M3_2x1 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_cut_M1M3_2x1 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_IVX1_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_IVX1_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_IVX1_CV geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_cut_M1M4_2x1.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_cut_M1M4_2x1 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_cut_M1M4_2x1 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_PCHDL.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_PCHDL read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_PCHDL geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_NCHDL.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_NCHDL read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_NCHDL geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_NDTRIX1_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_NDTRIX1_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_NDTRIX1_CV geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_IVTRIX1_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_IVTRIX1_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_IVTRIX1_CV geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_NDX1_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_NDX1_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_NDX1_CV geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_TAPCELLB_CV read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_TAPCELLB_CV geometry by factor of 2
 Cell COMPARATOR read from path ../design/LELO_GR03_SKY130A
@@ -85,15 +98,19 @@ Cells JNWATR_PCH_4C5F0 in ../design/JNW_ATR_SKY130A and ../design/LELO_GR03_SKY1
 Cells JNWATR_NCH_4C5F0 in ../design/LELO_GR03_SKY130A/../JNW_ATR_SKY130A and ../design/LELO_GR03_SKY130A/../LELO_GR03_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
 Cells JNWATR_NCH_8C1F2 in ../design/JNW_ATR_SKY130A and ../design/LELO_GR03_SKY130A/../LELO_GR03_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
 Cells JNWTR_CAPX4 in ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A and ../design/LELO_GR03_SKY130A/../LELO_GR03_SKY130A/JNW_TR_SKY130A have matching git repository commits and can be considered equivalent.
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_RPPO4.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_RPPO4 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RPPO4 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_RES4.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_RES4 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RES4 geometry by factor of 2
 Cell LELOATR_LVT_PCH_4C5F0 read from path ../design/LELO_GR03_SKY130A/../LELO_GR03_SKY130A/../LELO_ATR_SKY130A
 Cell JNWATR_PCH_2C5F0 read from path ../design/LELO_GR03_SKY130A/../JNW_ATR_SKY130A
 Scaled magic input cell JNWATR_PCH_2C5F0 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_RPPO2.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_RPPO2 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RPPO2 geometry by factor of 2
+File <../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A/JNWTR_RES2.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_RES2 read from path ../design/LELO_GR03_SKY130A/../JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RES2 geometry by factor of 2
 Cell BIAS_CIRCUIT2 read from path ../design/LELO_GR03_SKY130A
@@ -101,11 +118,13 @@ Scaled magic input cell BIAS_CIRCUIT2 geometry by factor of 2
 Cells JNWATR_NCH_8C1F2 in ../design/JNW_ATR_SKY130A and ../design/LELO_GR03_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
 Cells JNWATR_PCH_8C1F2 in ../design/JNW_ATR_SKY130A and ../design/LELO_GR03_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
 Cells JNWATR_PCH_4C5F0 in ../design/JNW_ATR_SKY130A and ../design/LELO_GR03_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
+File <../design/JNW_TR_SKY130A/JNWTR_RPPO16.mag> is already locked by pid 20390.  Opening read-only.
 Warning:  Parent cell lists instance of "JNWTR_RPPO16" at bad file path ../design/LELO_GR03_SKY130A/JNW_TR_SKY130A/JNWTR_RPPO16.mag.
 The cell exists in the search paths at ../design/JNW_TR_SKY130A/JNWTR_RPPO16.mag.
 The discovered version will be used.
 Cell JNWTR_RPPO16 read from path ../design/JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RPPO16 geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_RES16.mag> is already locked by pid 20390.  Opening read-only.
 Cell JNWTR_RES16 read from path ../design/JNW_TR_SKY130A
 Scaled magic input cell JNWTR_RES16 geometry by factor of 2
 Warning:  Parent cell lists instance of "JNWTR_TIEL_CV" at bad file path ../design/LELO_GR03_SKY130A/JNW_TR_SKY130A/JNWTR_TIEL_CV.mag.
@@ -114,7 +133,7 @@ The discovered version will be used.
 Cell JNWTR_TIEL_CV read from path ../design/JNW_TR_SKY130A
 Scaled magic input cell JNWTR_TIEL_CV geometry by factor of 2
 Processing timestamp mismatches.
-Timestamp mismatches found in these cells: JNWTR_CAPX1, JNWTR_DFRNQNX1_CV, JNWTR_cut_M1M2_2x1, JNWTR_cut_M1M3_2x1, JNWTR_IVX1_CV, JNWTR_NDTRIX1_CV, JNWTR_IVTRIX1_CV, JNWTR_NDX1_CV, JNWTR_TAPCELLB_CV, JNWTR_CAPX4, JNWTR_RES4, JNWTR_RPPO2, JNWTR_RES2, JNWTR_RPPO4, JNWTR_RPPO16, JNWTR_RES16, JNWTR_NCHDL, JNWTR_PCHDL, JNWTR_cut_M1M4_2x1, JNWTR_TIEL_CV.
+Timestamp mismatches found in these cells: JNWTR_CAPX1, JNWTR_DFRNQNX1_CV, JNWTR_cut_M1M2_2x1, JNWTR_cut_M1M3_2x1, JNWTR_IVX1_CV, JNWTR_NDTRIX1_CV, JNWTR_IVTRIX1_CV, JNWTR_NDX1_CV, JNWTR_TAPCELLB_CV, JNWTR_CAPX4, JNWTR_RES4, LELOATR_LVT_PCH_4C5F0, JNWTR_RPPO2, JNWTR_RES2, JNWTR_RPPO4, JNWTR_RPPO16, JNWTR_RES16, JNWTR_NCHDL, JNWTR_PCHDL, JNWTR_cut_M1M4_2x1, JNWTR_TIEL_CV.
 DRC style is now "drc(full)"
 Loading DRC CIF style.
 No errors found.
